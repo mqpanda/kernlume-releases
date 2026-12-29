@@ -16,7 +16,7 @@ Live SSH telemetry, Menu Bar HUD, Desktop Floating Widget, embedded PTY terminal
 [![Dependencies](https://img.shields.io/badge/3rd--party%20deps-0-27272A?style=flat-square)](#privacy--security)
 [![Telemetry](https://img.shields.io/badge/telemetry-zero-27272A?style=flat-square)](#privacy--security)
 
-**[⬇ Download Kernlume v1.0.0 (.dmg)](https://github.com/mqpanda/kernlume-releases/releases/latest)** &nbsp;·&nbsp; [All Releases & SHA256SUMS](https://github.com/mqpanda/kernlume-releases/releases) &nbsp;·&nbsp; [Installation](#installation) &nbsp;·&nbsp; [Security](SECURITY.md)
+**[⬇ Download Kernlume v1.0.1 (.dmg)](https://github.com/mqpanda/kernlume-releases/releases/latest)** &nbsp;·&nbsp; [All Releases & SHA256SUMS](https://github.com/mqpanda/kernlume-releases/releases) &nbsp;·&nbsp; [Installation](#installation) &nbsp;·&nbsp; [Security](SECURITY.md)
 
 </div>
 
@@ -123,7 +123,7 @@ Configure custom polling intervals (`1–300s`), CPU/RAM/Disk alert thresholds, 
 
 ## Installation
 
-1. Download **`Kernlume-1.0.0-macOS-arm64.dmg`** (or `.zip`) from **[Latest Release](https://github.com/mqpanda/kernlume-releases/releases/latest)**.
+1. Download **`Kernlume-1.0.1-macOS-arm64.dmg`** (or `.zip`) from **[Latest Release](https://github.com/mqpanda/kernlume-releases/releases/latest)**.
 2. *(Optional)* Verify integrity against `SHA256SUMS`:
    ```bash
    shasum -a 256 -c SHA256SUMS

@@ -16,7 +16,7 @@
 [![Зависимости](https://img.shields.io/badge/сторонних%20зависимостей-0-27272A?style=flat-square)](#безопасность-и-приватность)
 [![Телеметрия](https://img.shields.io/badge/телеметрия-0-27272A?style=flat-square)](#безопасность-и-приватность)
 
-**[⬇ Скачать Kernlume v1.0.0 (.dmg)](https://github.com/mqpanda/kernlume-releases/releases/latest)** &nbsp;·&nbsp; [Все релизы и SHA256SUMS](https://github.com/mqpanda/kernlume-releases/releases) &nbsp;·&nbsp; [Установка](#установка) &nbsp;·&nbsp; [Безопасность](SECURITY.md)
+**[⬇ Скачать Kernlume v1.0.1 (.dmg)](https://github.com/mqpanda/kernlume-releases/releases/latest)** &nbsp;·&nbsp; [Все релизы и SHA256SUMS](https://github.com/mqpanda/kernlume-releases/releases) &nbsp;·&nbsp; [Установка](#установка) &nbsp;·&nbsp; [Безопасность](SECURITY.md)
 
 </div>
 
@@ -123,7 +123,7 @@
 
 ## Установка
 
-1. Скачайте **`Kernlume-1.0.0-macOS-arm64.dmg`** (или `.zip`) из **[последнего релиза](https://github.com/mqpanda/kernlume-releases/releases/latest)**.
+1. Скачайте **`Kernlume-1.0.1-macOS-arm64.dmg`** (или `.zip`) из **[последнего релиза](https://github.com/mqpanda/kernlume-releases/releases/latest)**.
 2. *(Опционально)* Проверьте контрольную сумму:
    ```bash
    shasum -a 256 -c SHA256SUMS
